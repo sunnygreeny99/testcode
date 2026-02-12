@@ -1,1 +1,17 @@
-https://script.google.com/macros/s/AKfycbx8wHATj-L1E5QA8BeoobMIhh7VOQACsB3P39oA-lvYKF8LlNBzSm9vRizhP9V_SSeb/exec
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Random Redirect</title>
+  <script>
+    const formA = "https://docs.google.com/forms/d/e/1FAIpQLSc3YCAN42QSPxlDD-SUtsxgU25yS4Y2yIZihXLniwNYLiGBXA/viewform?usp=header";
+    const formB = "https://docs.google.com/forms/d/e/1FAIpQLSdN_HnNu2DtiRN4OJfCIkRaOMG46dP4_hX--_H_IpF6SnRqSw/viewform?usp=header";
+
+    const chosen = Math.random() < 0.5 ? formA : formB;
+    window.location.href = chosen;
+  </script>
+</head>
+<body>
+  Redirecting…
+</body>
+</html>
